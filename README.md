@@ -45,4 +45,4 @@ Designed and built in February 2026 (spec-driven development: the full design �
 ## Author
 
 **Ghulam Rabbani** — BS Computer Science, University of Balochistan
-[LinkedIn](https://www.linkedin.com/in/ghulam-rabbani-85938bb1) · TechForSeed.com
+[LinkedIn](https://www.linkedin.com/in/rabbani-baloch) · TechForSeed.com
